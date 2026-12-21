@@ -1,0 +1,28 @@
+LP95 FORECASTING PROJECT - RUN SUMMARY
+Dataset: C:\Users\User\Desktop\Case Study 2\Data Set.csv 
+Observations: 429 
+Period: 1990-03-01 to 2025-11-01 
+Training observations: 417 
+Test observations: 12 
+
+FORECAST ACCURACY
+                Model      MAE     RMSE      MAPE
+1        ARIMA(3,1,0) 20.24119 24.55747  5.959586
+2 Holt's Linear Trend 37.77865 44.31735 11.085190
+3   Auto ARIMA: 3,1,0 36.40358 43.01719 10.688678
+
+STATIONARITY TESTS
+                          Series ADF_Statistic ADF_p_value PP_Statistic PP_p_value
+1                      Log level     -1.944691   0.6009548    -8.858867  0.6148683
+2 First difference of log series     -9.164455   0.0100000  -472.160497  0.0100000
+
+LJUNG-BOX TEST
+         Model Ljung_Box_Statistic Degrees_of_Freedom   p_value
+1 ARIMA(3,1,0)            17.74328                 21 0.6651872
+
+STRUCTURAL BREAKS
+  Observation      Month LP95_Cleaned
+1          78 1996-08-01         42.5
+2         195 2006-05-01         91.0
+3         259 2011-09-01        143.0
+4         365 2020-07-01        161.0

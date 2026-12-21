@@ -1,0 +1,78 @@
+ARIMA(3,1,0) MODEL
+Series: train_log 
+ARIMA(3,1,0) 
+
+Coefficients:
+          ar1     ar2     ar3
+      -0.0223  0.0503  0.1446
+s.e.   0.0485  0.0483  0.0483
+
+sigma^2 = 0.001294:  log likelihood = 794.4
+AIC=-1580.81   AICc=-1580.71   BIC=-1564.68
+
+Training set error measures:
+                      ME       RMSE        MAE       MPE      MAPE      MASE        ACF1
+Training set 0.005604808 0.03579905 0.01355832 0.1256958 0.3069337 0.1321295 -0.02327959
+
+AUTOMATIC ARIMA MODEL
+Series: train_log 
+ARIMA(3,1,0) with drift 
+
+Coefficients:
+          ar1     ar2     ar3   drift
+      -0.0538  0.0167  0.1130  0.0068
+s.e.   0.0487  0.0487  0.0486  0.0019
+
+sigma^2 = 0.001262:  log likelihood = 800.17
+AIC=-1590.33   AICc=-1590.19   BIC=-1570.18
+
+Training set error measures:
+                        ME       RMSE        MAE          MPE      MAPE      MASE        ACF1
+Training set 0.00001324999 0.03530766 0.01628463 -0.001106845 0.3739848 0.1586981 0.004695948
+
+HOLT'S LINEAR TREND MODEL
+         Point Forecast    Lo 80    Hi 80    Lo 95    Hi 95
+Dec 2024       5.923483 5.877694 5.969271 5.853455 5.993510
+Jan 2025       5.930153 5.866252 5.994054 5.832425 6.027881
+Feb 2025       5.936823 5.858910 6.014737 5.817665 6.055982
+Mar 2025       5.943494 5.853727 6.033261 5.806207 6.080780
+Apr 2025       5.950164 5.849934 6.050394 5.796875 6.103453
+May 2025       5.956834 5.847133 6.066536 5.789060 6.124609
+Jun 2025       5.963505 5.845085 6.081925 5.782397 6.144612
+Jul 2025       5.970175 5.843635 6.096716 5.776648 6.163702
+Aug 2025       5.976846 5.842674 6.111017 5.771647 6.182044
+Sep 2025       5.983516 5.842122 6.124909 5.767273 6.199759
+Oct 2025       5.990186 5.841921 6.138451 5.763434 6.216938
+Nov 2025       5.996857 5.842023 6.151690 5.760059 6.233654
+
+R SESSION INFORMATION
+R version 4.4.0 (2024-04-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=English_United States.utf8  LC_CTYPE=English_United States.utf8    LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                           LC_TIME=English_United States.utf8    
+
+time zone: Asia/Colombo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] tidyr_1.3.1       strucchange_1.5-4 sandwich_3.1-3    ggplot2_4.0.3     urca_1.3-4        tseries_0.10-61  
+ [7] forecast_9.0.2    zoo_1.8-15        lubridate_1.9.5   dplyr_1.2.1       readr_2.2.0      
+
+loaded via a namespace (and not attached):
+ [1] utf8_1.2.4         generics_0.1.3     lattice_0.22-6     hms_1.1.3          magrittr_2.0.3     grid_4.4.0        
+ [7] timechange_0.4.0   RColorBrewer_1.1-3 purrr_1.2.2        fansi_1.0.6        scales_1.4.0       textshaping_1.0.0 
+[13] cli_3.6.3          rlang_1.2.0        crayon_1.5.3       bit64_4.6.0-1      withr_3.0.1        tools_4.4.0       
+[19] parallel_4.4.0     tzdb_0.5.0         colorspace_2.1-1   curl_6.2.1         vctrs_0.7.3        R6_2.5.1          
+[25] lifecycle_1.0.5    bit_4.5.0.1        vroom_1.7.1        ragg_1.3.3         pkgconfig_2.0.3    pillar_1.9.0      
+[31] gtable_0.3.6       glue_1.7.0         quantmod_0.4.28    Rcpp_1.1.1         systemfonts_1.2.1  tibble_3.2.1      
+[37] tidyselect_1.2.1   rstudioapi_0.17.1  farver_2.1.2       nlme_3.1-164       labeling_0.4.3     xts_0.14.1        
+[43] timeDate_4041.110  fracdiff_1.5-3     compiler_4.4.0     S7_0.2.2           quadprog_1.5-8     TTR_0.24.4        
